@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CertChain | Academic Certificate Verification</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="page-bg home-bg"></div>
+  <header class="topbar">
+    <a class="brand" href="index.html"><i class="fa-solid fa-certificate"></i><span>CertChain</span></a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.php">About</a>
+      <a href="verify_certificate.php">Verify</a>
+      <a class="btn btn-ghost" href="login.php"><i class="fa-solid fa-right-to-bracket"></i> Login</a>
+    </nav>
+  </header>
+
+  <main class="hero">
+    <section class="hero-copy reveal">
+      <span class="eyebrow"><i class="fa-solid fa-link"></i> Blockchain-Based Academic Trust</span>
+      <h1>Verify academic certificates instantly and securely.</h1>
+      <p>CertChain helps institutions issue tamper-evident certificates and lets students, employers, and admins validate records using certificate IDs, SHA-256 hashes, and blockchain-style history.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="verify_certificate.php"><i class="fa-solid fa-shield-halved"></i> Verify Certificate</a>
+        <a class="btn btn-light" href="register.php"><i class="fa-solid fa-user-plus"></i> Create Account</a>
+      </div>
+    </section>
+
+    <section class="hero-panel glass reveal delay-1">
+      <div class="status-pill verified"><i class="fa-solid fa-circle-check"></i> Verified Chain</div>
+      <div class="certificate-preview">
+        <div>
+          <small>Academic Credential</small>
+          <h2>Bachelor of Technology</h2>
+          <p>Issued by Digital University</p>
+        </div>
+        <i class="fa-solid fa-award award-icon"></i>
+      </div>
+      <div class="hash-box">
+        <span>SHA-256 Hash</span>
+        <code>9f7c2a0b5d...81e6</code>
+      </div>
+      <div class="chain-mini">
+        <span></span><span></span><span></span><span></span>
+      </div>
+    </section>
+  </main>
+
+  <section class="feature-band">
+    <article>
+      <i class="fa-solid fa-building-columns"></i>
+      <h3>Institution Issuing</h3>
+      <p>Upload certificates, generate file hashes, and publish each record to the simulated blockchain ledger.</p>
+    </article>
+    <article>
+      <i class="fa-solid fa-qrcode"></i>
+      <h3>QR Verification</h3>
+      <p>Each certificate receives a QR code linking to its public verification details.</p>
+    </article>
+    <article>
+      <i class="fa-solid fa-user-shield"></i>
+      <h3>Admin Oversight</h3>
+      <p>Admins can monitor users, certificates, and every block in the certificate chain.</p>
+    </article>
+  </section>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
